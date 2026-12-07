@@ -1,0 +1,387 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #101117;
+  color: #fafafa;
+  font:
+    16px Arial,
+    sans-serif;
+  color-scheme: dark;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  background: none;
+  border: none;
+  padding: 0;
+}
+button:hover,
+a:hover {
+  filter: brightness(1.15);
+  color: #93f4d1;
+}
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 3px solid #81e6cb;
+  outline-offset: 2px;
+}
+.wrap {
+  width: min(1280px, 92%);
+  margin: auto;
+}
+header {
+  border-bottom: 1px solid #292a34;
+}
+.bar,
+nav,
+.search,
+.brand,
+.heading,
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.bar {
+  height: 76px;
+  gap: 6%;
+}
+.brand {
+  font-weight: 800;
+  font-size: 25px;
+  letter-spacing: -1px;
+  gap: 10px;
+}
+.brand b {
+  background: #83f0c5;
+  color: #10201d;
+  border-radius: 11px;
+  padding: 4px 7px;
+}
+nav button {
+  color: #b2b4c2;
+  font-size: 15px;
+  height: 76px;
+  border-bottom: 3px solid transparent;
+}
+nav button[aria-current] {
+  color: #88f1ca;
+  border-color: currentColor;
+}
+.search,
+select,
+.secondary,
+.ratings button,
+.save,
+.close {
+  background: #22242f;
+  border: 1px solid #373944;
+  border-radius: 10px;
+}
+.search {
+  margin-left: auto;
+  padding: 10px 14px;
+  gap: 9px;
+  color: #bfc2cc;
+}
+.search input {
+  background: none;
+  border: none;
+  width: 180px;
+}
+.hero {
+  margin-top: 28px;
+  border-radius: 22px;
+  padding: 38px 4%;
+  background:
+    linear-gradient(90deg, #192c30 0%, #192c30 29%, transparent 66%),
+    url("/hero.webp") left 36% center/auto 100% no-repeat,
+    #192c30;
+  overflow: hidden;
+}
+.hero {
+  background-position:
+    center,
+    21% center,
+    center;
+}
+small,
+.link,
+a {
+  color: #85efc7;
+}
+.hero small {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+h1 {
+  font-size: clamp(48px, 6vw, 80px);
+  letter-spacing: -0.06em;
+  margin: 15px 0 0;
+  line-height: 1.05;
+}
+.hero strong {
+  font-size: 23px;
+  letter-spacing: -0.5px;
+}
+p {
+  line-height: 1.55;
+  color: #bdc3cf;
+}
+.hero p {
+  max-width: min(37%, 390px);
+  color: #d7e2e2;
+}
+.primary,
+.secondary {
+  padding: 12px 17px;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 4px 5px 4px 0;
+}
+.primary,
+.ratings button[aria-pressed="true"] {
+  border-radius: 10px;
+  background: #87f0c6;
+  color: #112723;
+  border: 1px solid transparent;
+}
+.secondary {
+  background: #18242cd9;
+  border-color: #69747b;
+}
+.heading {
+  margin-top: 36px;
+  gap: 14px;
+}
+.heading span,
+article span,
+footer {
+  color: #a6a9b9;
+  font-size: 14px;
+}
+h2 {
+  font-size: 29px;
+  letter-spacing: -1px;
+  margin: 0;
+}
+.filters {
+  margin: 20px 0;
+  gap: 10px;
+}
+select {
+  padding: 9px 12px;
+  font-size: 14px;
+}
+.filters select:last-child {
+  margin-left: auto;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 29px 18px;
+}
+article {
+  position: relative;
+  min-width: 0;
+}
+.card {
+  width: 100%;
+  text-align: left;
+  display: grid;
+  gap: 9px;
+}
+.card img {
+  width: 100%;
+  aspect-ratio: 0.7;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 4px;
+  background: #262934;
+}
+.card strong {
+  line-height: 1.35;
+}
+.card:hover img {
+  filter: brightness(1.1);
+}
+em {
+  color: #ffce62;
+  font-style: normal;
+}
+.save,
+.close {
+  position: absolute;
+  right: 9px;
+  top: 9px;
+  width: 36px;
+  height: 36px;
+  background: #10121ee8;
+  display: grid;
+  place-items: center;
+}
+.save[aria-pressed="true"] {
+  color: #86f0c8;
+}
+article p,
+article small {
+  font-size: 13px;
+  margin: 8px 0;
+  display: block;
+}
+footer {
+  border-top: 1px solid #30323c;
+  margin-top: 50px;
+  padding: 24px 0;
+  line-height: 1.6;
+}
+dialog {
+  background: #191b25;
+  color: white;
+  width: min(550px, 94%);
+  border: 1px solid #404350;
+  padding: 0;
+  border-radius: 20px;
+}
+dialog::backdrop {
+  background: #000b;
+}
+.detail {
+  padding: 32px 24px;
+}
+.detail img {
+  float: left;
+  width: 31%;
+  margin: 0 20px 15px 0;
+  border-radius: 10px;
+}
+.detail h2 {
+  margin: 10px 20px 10px 0;
+}
+.close {
+  font-size: 24px;
+}
+.ratings {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 4px;
+  margin-bottom: 14px;
+}
+.ratings button {
+  padding: 10px 0;
+}
+.related {
+  display: block;
+  text-align: left;
+  padding: 12px 0;
+  border-top: 1px solid #363744;
+  width: 100%;
+}
+@media (max-width: 1050px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .hero {
+    background-position:
+      center,
+      27% center,
+      center;
+  }
+  .bar {
+    gap: 3%;
+  }
+}
+@media (max-width: 760px) {
+  .bar {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 14px;
+  }
+  .brand {
+    font-size: 20px;
+  }
+  .search input {
+    width: 105px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 35px;
+  }
+  nav button {
+    height: 52px;
+  }
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .hero {
+    background:
+      linear-gradient(0deg, #172b30 8%, #172b30ed 45%, transparent 85%),
+      url("/hero.webp") 35% top/auto 65% no-repeat,
+      #172b30;
+    padding: 145px 18px 18px;
+    margin-top: 16px;
+  }
+  .hero p {
+    max-width: 100%;
+    font-size: 14px;
+  }
+  .hero strong {
+    font-size: 19px;
+  }
+  .hero small {
+    text-shadow: 0 1px 5px #000;
+  }
+  .filters {
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  select {
+    padding: 9px 4px;
+    font-size: 13px;
+  }
+  .heading {
+    margin-top: 24px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  .ratings {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 12px;
+  }
+  .primary,
+  .secondary {
+    padding: 11px;
+  }
+  .detail {
+    padding: 32px 15px;
+  }
+  .search {
+    padding: 8px;
+  }
+  .hero {
+    background-position:
+      center,
+      36% top,
+      center;
+  }
+}

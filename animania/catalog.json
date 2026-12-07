@@ -1,0 +1,789 @@
+[
+ {
+  "id": 52991,
+  "title": "Frieren: Beyond Journey’s End",
+  "year": 2023,
+  "tags": [
+   "Fantasy",
+   "Adventure",
+   "Drama"
+  ],
+  "kind": "TV",
+  "score": 9.24,
+  "alias": "Sousou no Frieren"
+ },
+ {
+  "id": 5114,
+  "title": "Fullmetal Alchemist: Brotherhood",
+  "year": 2009,
+  "tags": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "kind": "TV",
+  "score": 9.11,
+  "alias": "Fullmetal Alchemist: Brotherhood"
+ },
+ {
+  "id": 38000,
+  "title": "Demon Slayer",
+  "year": 2019,
+  "tags": [
+   "Action",
+   "Fantasy",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 8.39,
+  "alias": "Kimetsu no Yaiba"
+ },
+ {
+  "id": 1535,
+  "title": "Death Note",
+  "year": 2006,
+  "tags": [
+   "Mystery",
+   "Thriller",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 8.62,
+  "alias": "Death Note"
+ },
+ {
+  "id": 32281,
+  "title": "Your Name",
+  "year": 2016,
+  "tags": [
+   "Romance",
+   "Drama",
+   "Supernatural"
+  ],
+  "kind": "Movie",
+  "score": 8.82,
+  "alias": "Kimi no Na wa."
+ },
+ {
+  "id": 37510,
+  "title": "Mob Psycho 100 II",
+  "year": 2019,
+  "tags": [
+   "Comedy",
+   "Action",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 8.78,
+  "alias": "Mob Psycho 100 II"
+ },
+ {
+  "id": 1,
+  "title": "Cowboy Bebop",
+  "year": 1998,
+  "tags": [
+   "Sci-Fi",
+   "Action",
+   "Adventure"
+  ],
+  "kind": "TV",
+  "score": 8.75,
+  "alias": "Cowboy Bebop"
+ },
+ {
+  "id": 40748,
+  "title": "Jujutsu Kaisen",
+  "year": 2020,
+  "tags": [
+   "Action",
+   "Supernatural",
+   "Fantasy"
+  ],
+  "kind": "TV",
+  "score": 8.48,
+  "alias": "Jujutsu Kaisen"
+ },
+ {
+  "id": 21,
+  "title": "One Piece",
+  "year": 1999,
+  "tags": [
+   "Adventure",
+   "Action",
+   "Fantasy"
+  ],
+  "kind": "TV",
+  "score": 8.72,
+  "alias": "One Piece"
+ },
+ {
+  "id": 9253,
+  "title": "Steins;Gate",
+  "year": 2011,
+  "tags": [
+   "Sci-Fi",
+   "Thriller",
+   "Drama"
+  ],
+  "kind": "TV",
+  "score": 9.07,
+  "alias": "Steins;Gate"
+ },
+ {
+  "id": 20583,
+  "title": "Haikyu!!",
+  "year": 2014,
+  "tags": [
+   "Sports",
+   "Comedy",
+   "School"
+  ],
+  "kind": "TV",
+  "score": 8.43,
+  "alias": "Haikyuu!!"
+ },
+ {
+  "id": 11061,
+  "title": "Hunter x Hunter",
+  "year": 2011,
+  "tags": [
+   "Adventure",
+   "Action",
+   "Fantasy"
+  ],
+  "kind": "TV",
+  "score": 9.03,
+  "alias": "Hunter x Hunter (2011)"
+ },
+ {
+  "id": 20,
+  "title": "Naruto",
+  "year": 2002,
+  "tags": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "kind": "TV",
+  "score": 8.03,
+  "alias": "Naruto"
+ },
+ {
+  "id": 199,
+  "title": "Spirited Away",
+  "year": 2001,
+  "tags": [
+   "Fantasy",
+   "Adventure",
+   "Supernatural"
+  ],
+  "kind": "Movie",
+  "score": 8.77,
+  "alias": "Sen to Chihiro no Kamikakushi"
+ },
+ {
+  "id": 16498,
+  "title": "Attack on Titan",
+  "year": 2013,
+  "tags": [
+   "Action",
+   "Drama",
+   "Mystery"
+  ],
+  "kind": "TV",
+  "score": 8.58,
+  "alias": "Shingeki no Kyojin"
+ },
+ {
+  "id": 44511,
+  "title": "Chainsaw Man",
+  "year": 2022,
+  "tags": [
+   "Action",
+   "Supernatural",
+   "Fantasy"
+  ],
+  "kind": "TV",
+  "score": 8.41,
+  "alias": "Chainsaw Man"
+ },
+ {
+  "id": 54492,
+  "title": "The Apothecary Diaries",
+  "year": 2023,
+  "tags": [
+   "Mystery",
+   "Drama",
+   "Historical"
+  ],
+  "kind": "TV",
+  "score": 8.84,
+  "alias": "Kusuriya no Hitorigoto"
+ },
+ {
+  "id": 50265,
+  "title": "Spy x Family",
+  "year": 2022,
+  "tags": [
+   "Comedy",
+   "Action",
+   "Family"
+  ],
+  "kind": "TV",
+  "score": 8.4,
+  "alias": "Spy x Family"
+ },
+ {
+  "id": 28851,
+  "title": "A Silent Voice",
+  "year": 2016,
+  "tags": [
+   "Drama",
+   "School"
+  ],
+  "kind": "Movie",
+  "score": 8.93,
+  "alias": "Koe no Katachi"
+ },
+ {
+  "id": 23273,
+  "title": "Your Lie in April",
+  "year": 2014,
+  "tags": [
+   "Music",
+   "Drama",
+   "Romance"
+  ],
+  "kind": "TV",
+  "score": 8.64,
+  "alias": "Shigatsu wa Kimi no Uso"
+ },
+ {
+  "id": 30,
+  "title": "Neon Genesis Evangelion",
+  "year": 1995,
+  "tags": [
+   "Sci-Fi",
+   "Drama",
+   "Mecha"
+  ],
+  "kind": "TV",
+  "score": 8.38,
+  "alias": "Shinseiki Evangelion"
+ },
+ {
+  "id": 1575,
+  "title": "Code Geass",
+  "year": 2006,
+  "tags": [
+   "Sci-Fi",
+   "Mecha",
+   "Thriller"
+  ],
+  "kind": "TV",
+  "score": 8.71,
+  "alias": "Code Geass: Hangyaku no Lelouch"
+ },
+ {
+  "id": 31043,
+  "title": "Erased",
+  "year": 2016,
+  "tags": [
+   "Mystery",
+   "Thriller",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 8.31,
+  "alias": "Boku dake ga Inai Machi"
+ },
+ {
+  "id": 205,
+  "title": "Samurai Champloo",
+  "year": 2004,
+  "tags": [
+   "Action",
+   "Adventure",
+   "Historical"
+  ],
+  "kind": "TV",
+  "score": 8.52,
+  "alias": "Samurai Champloo"
+ },
+ {
+  "id": 19,
+  "title": "Monster",
+  "year": 2004,
+  "tags": [
+   "Mystery",
+   "Drama",
+   "Thriller"
+  ],
+  "kind": "TV",
+  "score": 8.9,
+  "alias": "Monster"
+ },
+ {
+  "id": 269,
+  "title": "Bleach",
+  "year": 2004,
+  "tags": [
+   "Action",
+   "Adventure",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 8.01,
+  "alias": "Bleach"
+ },
+ {
+  "id": 523,
+  "title": "My Neighbor Totoro",
+  "year": 1988,
+  "tags": [
+   "Family",
+   "Fantasy",
+   "Adventure"
+  ],
+  "kind": "Movie",
+  "score": 8.25,
+  "alias": "Tonari no Totoro"
+ },
+ {
+  "id": 431,
+  "title": "Howl’s Moving Castle",
+  "year": 2004,
+  "tags": [
+   "Fantasy",
+   "Romance",
+   "Adventure"
+  ],
+  "kind": "Movie",
+  "score": 8.67,
+  "alias": "Howl no Ugoku Shiro"
+ },
+ {
+  "id": 164,
+  "title": "Princess Mononoke",
+  "year": 1997,
+  "tags": [
+   "Fantasy",
+   "Adventure",
+   "Historical"
+  ],
+  "kind": "Movie",
+  "score": 8.67,
+  "alias": "Mononoke Hime"
+ },
+ {
+  "id": 22535,
+  "title": "Parasyte",
+  "year": 2014,
+  "tags": [
+   "Sci-Fi",
+   "Thriller",
+   "Action"
+  ],
+  "kind": "TV",
+  "score": 8.32,
+  "alias": "Kiseijuu: Sei no Kakuritsu"
+ },
+ {
+  "id": 30276,
+  "title": "One Punch Man",
+  "year": 2015,
+  "tags": [
+   "Comedy",
+   "Action",
+   "Sci-Fi"
+  ],
+  "kind": "TV",
+  "score": 8.47,
+  "alias": "One Punch Man"
+ },
+ {
+  "id": 31964,
+  "title": "My Hero Academia",
+  "year": 2016,
+  "tags": [
+   "Action",
+   "School",
+   "Fantasy"
+  ],
+  "kind": "TV",
+  "score": 7.82,
+  "alias": "Boku no Hero Academia"
+ },
+ {
+  "id": 24833,
+  "title": "Assassination Classroom",
+  "year": 2015,
+  "tags": [
+   "Comedy",
+   "Action",
+   "School"
+  ],
+  "kind": "TV",
+  "score": 8.06,
+  "alias": "Ansatsu Kyoushitsu"
+ },
+ {
+  "id": 853,
+  "title": "Ouran High School Host Club",
+  "year": 2006,
+  "tags": [
+   "Comedy",
+   "Romance",
+   "School"
+  ],
+  "kind": "TV",
+  "score": 8.16,
+  "alias": "Ouran Koukou Host Club"
+ },
+ {
+  "id": 4224,
+  "title": "Toradora!",
+  "year": 2008,
+  "tags": [
+   "Romance",
+   "Comedy",
+   "School"
+  ],
+  "kind": "TV",
+  "score": 8.03,
+  "alias": "Toradora!"
+ },
+ {
+  "id": 2167,
+  "title": "Clannad",
+  "year": 2007,
+  "tags": [
+   "Drama",
+   "Romance",
+   "School"
+  ],
+  "kind": "TV",
+  "score": 7.99,
+  "alias": "Clannad"
+ },
+ {
+  "id": 9989,
+  "title": "Anohana",
+  "year": 2011,
+  "tags": [
+   "Drama",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 8.28,
+  "alias": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai."
+ },
+ {
+  "id": 10162,
+  "title": "Usagi Drop",
+  "year": 2011,
+  "tags": [
+   "Family",
+   "Drama"
+  ],
+  "kind": "TV",
+  "score": 8.31,
+  "alias": "Usagi Drop"
+ },
+ {
+  "id": 457,
+  "title": "Mushishi",
+  "year": 2005,
+  "tags": [
+   "Fantasy",
+   "Mystery",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 8.65,
+  "alias": "Mushishi"
+ },
+ {
+  "id": 4081,
+  "title": "Natsume’s Book of Friends",
+  "year": 2008,
+  "tags": [
+   "Fantasy",
+   "Supernatural",
+   "Drama"
+  ],
+  "kind": "TV",
+  "score": 8.3,
+  "alias": "Natsume Yuujinchou"
+ },
+ {
+  "id": 12355,
+  "title": "Wolf Children",
+  "year": 2012,
+  "tags": [
+   "Family",
+   "Drama",
+   "Fantasy"
+  ],
+  "kind": "Movie",
+  "score": 8.56,
+  "alias": "Ookami Kodomo no Ame to Yuki"
+ },
+ {
+  "id": 16662,
+  "title": "The Wind Rises",
+  "year": 2013,
+  "tags": [
+   "Historical",
+   "Drama",
+   "Romance"
+  ],
+  "kind": "Movie",
+  "score": 8.14,
+  "alias": "Kaze Tachinu"
+ },
+ {
+  "id": 28891,
+  "title": "Haikyu!! Second Season",
+  "year": 2015,
+  "tags": [
+   "Sports",
+   "Comedy",
+   "School"
+  ],
+  "kind": "TV",
+  "score": 8.61,
+  "alias": "Haikyuu!! Second Season"
+ },
+ {
+  "id": 11741,
+  "title": "Fate/Zero Season 2",
+  "year": 2012,
+  "tags": [
+   "Action",
+   "Fantasy",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 8.53,
+  "alias": "Fate/Zero 2nd Season"
+ },
+ {
+  "id": 13601,
+  "title": "Psycho-Pass",
+  "year": 2012,
+  "tags": [
+   "Sci-Fi",
+   "Thriller",
+   "Mystery"
+  ],
+  "kind": "TV",
+  "score": 8.32,
+  "alias": "Psycho-Pass"
+ },
+ {
+  "id": 2001,
+  "title": "Gurren Lagann",
+  "year": 2007,
+  "tags": [
+   "Mecha",
+   "Action",
+   "Sci-Fi"
+  ],
+  "kind": "TV",
+  "score": 8.65,
+  "alias": "Tengen Toppa Gurren Lagann"
+ },
+ {
+  "id": 6,
+  "title": "Trigun",
+  "year": 1998,
+  "tags": [
+   "Sci-Fi",
+   "Adventure",
+   "Action"
+  ],
+  "kind": "TV",
+  "score": 8.22,
+  "alias": "Trigun"
+ },
+ {
+  "id": 20507,
+  "title": "Noragami",
+  "year": 2014,
+  "tags": [
+   "Supernatural",
+   "Comedy",
+   "Action"
+  ],
+  "kind": "TV",
+  "score": 7.94,
+  "alias": "Noragami"
+ },
+ {
+  "id": 14719,
+  "title": "JoJo’s Bizarre Adventure",
+  "year": 2012,
+  "tags": [
+   "Adventure",
+   "Action",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 7.87,
+  "alias": "JoJo no Kimyou na Bouken (TV)"
+ },
+ {
+  "id": 37779,
+  "title": "The Promised Neverland",
+  "year": 2019,
+  "tags": [
+   "Mystery",
+   "Thriller",
+   "Fantasy"
+  ],
+  "kind": "TV",
+  "score": 8.46,
+  "alias": "Yakusoku no Neverland"
+ },
+ {
+  "id": 33352,
+  "title": "Violet Evergarden",
+  "year": 2018,
+  "tags": [
+   "Drama",
+   "Fantasy"
+  ],
+  "kind": "TV",
+  "score": 8.7,
+  "alias": "Violet Evergarden"
+ },
+ {
+  "id": 37521,
+  "title": "Vinland Saga",
+  "year": 2019,
+  "tags": [
+   "Historical",
+   "Adventure",
+   "Drama"
+  ],
+  "kind": "TV",
+  "score": 8.78,
+  "alias": "Vinland Saga"
+ },
+ {
+  "id": 41467,
+  "title": "Bleach: Thousand-Year Blood War",
+  "year": 2022,
+  "tags": [
+   "Action",
+   "Supernatural",
+   "Adventure"
+  ],
+  "kind": "TV",
+  "score": 8.97,
+  "alias": "Bleach: Sennen Kessen-hen"
+ },
+ {
+  "id": 47917,
+  "title": "Bocchi the Rock!",
+  "year": 2022,
+  "tags": [
+   "Music",
+   "Comedy",
+   "School"
+  ],
+  "kind": "TV",
+  "score": 8.72,
+  "alias": "Bocchi the Rock!"
+ },
+ {
+  "id": 49596,
+  "title": "Blue Lock",
+  "year": 2022,
+  "tags": [
+   "Sports",
+   "Drama"
+  ],
+  "kind": "TV",
+  "score": 8.08,
+  "alias": "Blue Lock"
+ },
+ {
+  "id": 52299,
+  "title": "Solo Leveling",
+  "year": 2024,
+  "tags": [
+   "Action",
+   "Fantasy",
+   "Adventure"
+  ],
+  "kind": "TV",
+  "score": 8.12,
+  "alias": "Ore dake Level Up na Ken"
+ },
+ {
+  "id": 57334,
+  "title": "Dandadan",
+  "year": 2024,
+  "tags": [
+   "Comedy",
+   "Action",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 8.37,
+  "alias": "Dandadan"
+ },
+ {
+  "id": 50346,
+  "title": "Call of the Night",
+  "year": 2022,
+  "tags": [
+   "Romance",
+   "Supernatural"
+  ],
+  "kind": "TV",
+  "score": 7.94,
+  "alias": "Yofukashi no Uta"
+ },
+ {
+  "id": 52701,
+  "title": "Delicious in Dungeon",
+  "year": 2024,
+  "tags": [
+   "Fantasy",
+   "Adventure",
+   "Comedy"
+  ],
+  "kind": "TV",
+  "score": 8.58,
+  "alias": "Dungeon Meshi"
+ },
+ {
+  "id": 38826,
+  "title": "Weathering with You",
+  "year": 2019,
+  "tags": [
+   "Romance",
+   "Fantasy",
+   "Drama"
+  ],
+  "kind": "Movie",
+  "score": 8.26,
+  "alias": "Tenki no Ko"
+ },
+ {
+  "id": 50594,
+  "title": "Suzume",
+  "year": 2022,
+  "tags": [
+   "Adventure",
+   "Fantasy",
+   "Drama"
+  ],
+  "kind": "Movie",
+  "score": 8.23,
+  "alias": "Suzume no Tojimari"
+ }
+]

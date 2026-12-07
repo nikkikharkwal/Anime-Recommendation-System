@@ -1,37 +1,23 @@
-# Anime Recommendation System 
-Check out the live demo : [Nikki-ARS](https://animania-pwa.herokuapp.com)
+# Animania · Anime Recommendation System
 
-### Resources
-Jikan (Unofficial MAL API), documentation can be found here: [MyAnimeList API](https://jikan.docs.apiary.io/#) 
-Dataset, which will be used for training the model: [MyAnimeList Dataset](https://www.kaggle.com/azathoth42/myanimelist)
+The current app lives in [animania](animania/README.md). Rate a few anime and open **For you** to explore personalised suggestions. The app combines historical viewer preferences with genre similarity and runs without signing in.
 
-## Algorithm: Matching Users to Recommendations
-### User-Based Collaborative Filtering for a Personalized Recommendations List
-We want to find a set of similar users and based on what similar users have rated highly or favourited, these will be matched to the user. Similarity will be defined based on cosine similarity.
+[Open the GitHub Pages demo after deployment](https://nikkikharkwal.github.io/Anime-Recommendation-System/)
 
-### Matching to General Trends
-- Display a list of anime based on overall ranking or popularity (this can be all fetched through the API)
-- Additional refinements include filtering genres and type of anime (i.e., TV series or movie)
+## Development
 
-## User Profiles
-- Email as username
-- Can sign in using Google or Facebook (using Firebase authentication)
-- Has a "Completed" List and a "To Watch List"
-- Completed animes must be rated by a user so that recommendations can be provided
-- Settings info
+Use Node 24 and run the following commands from the repository root.
 
-## Main Features
-- See the general trends and a personalized recommendation list
-- Add watched or to watch anime into "completed" and "to watch" list respectively
-- Completed animes, each having a rating (1-10), will be used to train the dataset and predict similar users
-- Modify the number of recommendations given in the settings page
+```sh
+cd animania
+npm ci
+npm test
+npm run build
+npx vite preview
+```
 
-## Technologies Used
-- Languages: Python, JavaScript, HTML, CSS
-- Frameworks: ReactJS (Front-End), Python Flask (Back-End)
-- Database: MongoDB
-- APIs/Other: JikanAPI, Google Sheets API, Firebase Authentication, Progressive Web App (PWA)
+The original Flask and React prototype remains at the repository root for reference. See [original notes](ORIGINAL.md). Deploy only the new app.
 
-## Authors
+## Publish
 
-- NIKHILESH SINGH
+Select **Settings → Pages → Source → GitHub Actions**. Merge the update into main or run the Animania workflow on main. Once the deployment succeeds, replace the old Heroku URL in the repository About panel with the Pages URL shown by Actions. Adjust the demo link above if using a custom domain.
